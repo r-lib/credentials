@@ -18,6 +18,23 @@ keys. The package both helps the user to setup a local git installation, and
 also provides a back-end for git/ssh client libraries to authenticate with 
 existing user credentials.
 
+## Installation
+
+You can install the released version of `credentials` from [CRAN](https://cran.r-project.org/package=credentials) with:
+
+```r
+install.packages("credentials")
+```
+
+You can install the development version from [GitHub](https://github.com/r-lib/credentials) with:
+
+```r
+# install.packages("remotes")
+remotes::install_github("r-lib/credentials")
+```
+
+## Usage
+
 ### Setting your GITHUB_PAT
 
 Automatically populate your `GITHUB_PAT` environment variable from the native git credential store. The credential manager will safely prompt the user for credentials when needed.
